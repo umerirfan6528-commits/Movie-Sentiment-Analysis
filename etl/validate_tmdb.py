@@ -11,7 +11,7 @@ class AuthorDetails(BaseModel):
 class Review(BaseModel):
     id: str = Field(min_length=1)
     content: str = Field(min_length=1)
-    author_details:AuthorDetails = Field(
+    author_details: AuthorDetails = Field(
         default_factory=AuthorDetails
     )
 
