@@ -26,7 +26,7 @@ load_dotenv(BASE_DIR / ".env")
 
 sns.set_theme(style="whitegrid")
 
-
+#function to load reviews from Supabase
 def load_reviews():
     """Read all TMDB reviews from Supabase."""
 
