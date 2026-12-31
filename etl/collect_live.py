@@ -7,7 +7,7 @@ from pydantic import ValidationError
 from validate_tmdb import MovieReview
 
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime,timezone
 
 import requests
 from dotenv import load_dotenv
