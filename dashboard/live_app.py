@@ -37,7 +37,7 @@ if not SUPABASE_URL or not SUPABASE_KEY:
 st.markdown("""
 <style>
     .stApp {
-        background: linear-gradient(180deg, #0B1020 0%, #0E1428 100%);
+        background: linear-gradient(180deg,#0B1020 0%, #0E1428 100%);
         color: #E5E7EB;
     }
 
