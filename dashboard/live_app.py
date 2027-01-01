@@ -484,7 +484,7 @@ if not st.session_state.get("dashboard_opened", False):
     }
 }
 
-.welcome-logo {
+.welcome-logo{
     animation: welcomeFadeUp 0.8s ease-out both;
 }
 
